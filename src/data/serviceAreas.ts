@@ -868,10 +868,10 @@ export const serviceAreaPages: ServiceAreaPage[] = [
     slug: 'water-damage-restoration-union-nj',
     areaName: 'Union',
     countyLabel: 'Union County, NJ',
-    title: 'Water Damage Restoration Union NJ | G&OwaterDamage',
+    title: 'Water Damage Restoration in Union, NJ | G&O',
     description:
-      'Structural drying, appliance leak mitigation, and basement pumping for Union Township houses, condos, and Route 22 storefronts. Call (908) 224-8067.',
-    h1: 'Water Damage Restoration in Union, NJ',
+      'Union water restoration, structural drying, and basement pumping for Union Township houses, condos, and Route 22 storefronts. Call (908) 224-8067.',
+    h1: 'Water Damage Restoration Services in Union, NJ',
     heroDescription:
       'Balanced residential and commercial restoration support across Union Township homes, condos, and Morris Ave businesses. Call (908) 224-8067 to confirm coverage.',
     introHeading: 'Residential and commercial water restoration across Union Township',
@@ -1018,10 +1018,10 @@ export const serviceAreaPages: ServiceAreaPage[] = [
     slug: 'water-damage-restoration-rahway-nj',
     areaName: 'Rahway',
     countyLabel: 'Union County, NJ',
-    title: 'Water Damage Restoration Rahway NJ | G&OwaterDamage',
+    title: 'Water Damage Cleanup & Restoration in Rahway, NJ | G&O',
     description:
-      'Rahway River storm cleanup, deep-basement water removal, and downtown commercial drying in Rahway, NJ. Call (908) 224-8067 for current service availability.',
-    h1: 'Water Damage Restoration in Rahway, NJ',
+      'Water damage cleanup in Rahway, NJ: storm water removal, deep-basement pumping, and commercial drying. Call (908) 224-8067 for service availability.',
+    h1: 'Water Damage Cleanup in Rahway, NJ',
     heroDescription:
       'Focused on floodwater removal, burst pipe cleanup, and structural drying for Rahway homes and downtown buildings. Call (908) 224-8067 to check availability.',
     introHeading: 'Flooding, burst pipe cleanup, and water removal in Rahway',
@@ -1320,7 +1320,7 @@ export const serviceAreaPages: ServiceAreaPage[] = [
     countyLabel: 'Essex County, NJ',
     title: 'Water Damage Restoration Newark NJ | G&OwaterDamage',
     description:
-      'Standing water extraction and brick or plaster drying for Newark row houses, multi-family apartments, and shops. Call (908) 224-8067 to check availability.',
+      'Commercial and residential water damage restoration in Newark and Essex County, NJ. Standing water extraction and drying for apartments and shops. Call (908) 224-8067.',
     h1: 'Water Damage Restoration in Newark, NJ',
     heroDescription:
       'Serving commercial buildings, multi-unit apartments, and residential row houses in Newark from just across the Elizabethport line. Call (908) 224-8067.',

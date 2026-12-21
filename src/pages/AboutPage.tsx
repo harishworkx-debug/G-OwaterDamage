@@ -59,7 +59,7 @@ export default function AboutPage() {
               Water damage tends to get worse with time. Materials that stay wet can warp, stain, and start to smell, and moisture that gets trapped inside walls and floors is often the hardest to fix. That is why we encourage property owners to call as soon as they notice water.
             </p>
             <p>
-              Our current services cover water damage restoration, water extraction and removal, and structural drying. Each service page explains the work in more detail, so you can see what applies to your situation before you call.
+              Our services cover water damage restoration, emergency water extraction, structural drying, flood and basement cleanup, burst pipe cleanup, moisture inspection, storm damage restoration, sewage backup cleanup, and commercial water restoration—with availability confirmed directly by phone. Each service page explains the work in more detail, so you can see what applies to your situation before you call.
             </p>
           </div>
         </div>

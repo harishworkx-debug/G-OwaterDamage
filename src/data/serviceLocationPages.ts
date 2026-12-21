@@ -231,14 +231,15 @@ export const serviceLocationPages: ServiceLocationPage[] = [
   {
     slug: 'water-extraction-elizabeth-nj',
     serviceSlug: 'water-extraction',
-    title: 'Water Extraction Elizabeth NJ | G&O',
+    title: 'Water Extraction & Water Removal in Elizabeth, NJ | G&O',
     description:
-      'Emergency water removal and standing water removal in Elizabeth, NJ. Pumping floodwater from floors, carpets, and basements. Call (908) 224-8067.',
-    h1: 'Water Extraction Services in Elizabeth, NJ',
+      'Emergency water extraction and water removal in Elizabeth, NJ. Get help with standing water, flooded basements and wet flooring. Call G&OwaterDamage.',
+    h1: 'Emergency Water Extraction & Water Removal in Elizabeth, NJ',
     eyebrow: 'Emergency & Standing Water Removal',
     intro: [
-      'Physical water extraction is hundreds of times more efficient than waiting for pooled water to evaporate. Left sitting even a few hours, standing water wicks up baseboard trim, swells laminate seams, saturates subflooring, and turns a localized overflow into a multi-room tear-out.',
-      'G&OwaterDamage provides prompt emergency water removal and standing water removal in Elizabeth, NJ for flooded basements, soaked carpeting, and hard-floor spills. Call (908) 224-8067 and tell us the approximate water depth, flooring type, and rooms impacted so we can plan extraction equipment.',
+      'Standing water inside your home or business can damage flooring, carpets, drywall and other building materials. G&OwaterDamage provides water extraction and water removal services for properties in Elizabeth, NJ.',
+      'Whether you are dealing with a flooded basement, an overflowing appliance, a burst pipe or water entering after heavy rain, the first step is to identify the source and assess the affected areas. Our water removal process focuses on removing standing water and preparing affected materials for proper structural drying.',
+      'Call (908) 224-8067 to discuss your water damage situation and confirm service availability in Elizabeth and nearby communities.',
     ],
     sections: [
       {
@@ -1391,7 +1392,7 @@ export const serviceLocationPages: ServiceLocationPage[] = [
   {
     slug: 'commercial-water-damage-restoration-elizabeth-nj',
     serviceSlug: 'commercial-water-damage-restoration',
-    title: 'Commercial Water Damage Restoration Elizabeth NJ | G&O',
+    title: 'Commercial Water Damage Restoration in Elizabeth, NJ | G&O',
     description:
       'Commercial flood cleanup and business water damage restoration for retail stores, offices, and warehouses in Elizabeth, NJ. Call (908) 224-8067.',
     h1: 'Commercial Water Damage Restoration in Elizabeth, NJ',
